@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5642845565214496588
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6409843399809742993}
+  - component: {fileID: 5377829080582609121}
+  - component: {fileID: 3521436226080661293}
+  - component: {fileID: 6865446154894413502}
+  - component: {fileID: -8053568743300528368}
+  - component: {fileID: 1915869976449035203}
+  - component: {fileID: 7994099023651425974}
+  m_Layer: 0
+  m_Name: AiAssistant
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6409843399809742993
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5642845565214496588}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5377829080582609121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5642845565214496588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15b48d6fc1ef3b543b6f82b384f94363, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _geminiApiKey: xyz
+  _modelName: gemini-2.5-pro
+--- !u!114 &3521436226080661293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5642845565214496588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8e0ac3bc7146144da4724673ca0ec04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _openAIApiKey: xyz
+  _modelName: o3
+--- !u!114 &6865446154894413502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5642845565214496588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9402d7f1da632ea4089afab022bca2f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  service: 1
+  assistantHeaderPrompt: Assets/Ultimate Game Agent/Assistants/Prefab Placement/prefabPlacementHeaderPrompt.txt
+  chatGptRequester: {fileID: 3521436226080661293}
+  geminiRequester: {fileID: 5377829080582609121}
+  prefabLibraryPath: Assets/AIPrefabLibrary
+  inputImage: {fileID: 0}
+  parentTransform: {fileID: 0}
+--- !u!114 &-8053568743300528368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5642845565214496588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d38e6fec74b0ba845bbb7dc16053cbfb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  service: 1
+  assistantHeaderPrompt: Assets/Ultimate Game Agent/Assistants/Lighting/lightingHeaderPrompt.txt
+  chatGptRequester: {fileID: 3521436226080661293}
+  geminiRequester: {fileID: 5377829080582609121}
+--- !u!114 &1915869976449035203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5642845565214496588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8224d0dc1f5454c71acc39ff4f5e8cde, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  service: 1
+  assistantHeaderPrompt: Assets/Ultimate Game Agent/Assistants/Skybox/skyboxHeaderPrompt.txt
+  chatGptRequester: {fileID: 3521436226080661293}
+  geminiRequester: {fileID: 5377829080582609121}
+--- !u!114 &7994099023651425974
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5642845565214496588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28e21b07b2a7d4c7d9edebb7779295cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  service: 1
+  assistantHeaderPrompt: Assets/Ultimate Game Agent/Assistants/World Building Agent/worldBuildingAgentHeaderPrompt.txt
+  chatGptRequester: {fileID: 3521436226080661293}
+  geminiRequester: {fileID: 5377829080582609121}
+  imageReferencePath: Assets/AiReferenceImages/ReferenceImage.jpg
+  prefabPlacementAiAssistant: {fileID: 6865446154894413502}
+  lightingAiAssistant: {fileID: -8053568743300528368}
+  skyboxAiAssistant: {fileID: 1915869976449035203}

@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 2acd990cfb85801488e9a6ba59e85e13
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_ViewDataDictionary: {instanceID: 0}
+  - assistant: {fileID: 6865446154894413502, guid: 8ce93ac8fdc62364ba34718faa7a9145, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
