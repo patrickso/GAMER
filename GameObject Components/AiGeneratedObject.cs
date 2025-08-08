@@ -8,6 +8,8 @@ public class AiGeneratedObject : MonoBehaviour
     [Range(0f, 1f)]
     public float qualityValue;
 
+    string llmResponse = "Placeholder response";
+
     void OnSliderValueChanged(float newValue)
     {
         Debug.Log("Slider value changed to: " + newValue);
@@ -24,5 +26,19 @@ public class AiGeneratedObject : MonoBehaviour
     public string GetPromptUsed()
     {
         return promptUsed;
+    }
+
+    public void SetResponse(string response)
+    {
+        this.llmResponse = response;
+    }
+
+    public string GetResponse()
+    {
+        return llmResponse;
+    }
+
+    public float GetQualityValue(){
+        return qualityValue;
     }
 }

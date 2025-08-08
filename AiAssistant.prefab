@@ -49,7 +49,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15b48d6fc1ef3b543b6f82b384f94363, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _geminiApiKey: xyz
+  _geminiApiKey: AIzaSyCOB07iMbMsNDq5Hm2oOkME8SVF9ozdknw
   _modelName: gemini-2.5-pro
 --- !u!114 &3521436226080661293
 MonoBehaviour:
@@ -78,7 +78,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   service: 1
-  assistantHeaderPrompt: Assets/Ultimate Game Agent/Assistants/Prefab Placement/prefabPlacementHeaderPrompt.txt
+  assistantHeaderPrompt: Assets/GAMER/Assistants/Prefab Placement/prefabPlacementHeaderPrompt.txt
   chatGptRequester: {fileID: 3521436226080661293}
   geminiRequester: {fileID: 5377829080582609121}
   prefabLibraryPath: Assets/AIPrefabLibrary
@@ -97,7 +97,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   service: 1
-  assistantHeaderPrompt: Assets/Ultimate Game Agent/Assistants/Lighting/lightingHeaderPrompt.txt
+  assistantHeaderPrompt: Assets/GAMER/Assistants/Lighting/lightingHeaderPrompt.txt
   chatGptRequester: {fileID: 3521436226080661293}
   geminiRequester: {fileID: 5377829080582609121}
 --- !u!114 &1915869976449035203
@@ -113,7 +113,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   service: 1
-  assistantHeaderPrompt: Assets/Ultimate Game Agent/Assistants/Skybox/skyboxHeaderPrompt.txt
+  assistantHeaderPrompt: Assets/GAMER/Assistants/Skybox/skyboxHeaderPrompt.txt
   chatGptRequester: {fileID: 3521436226080661293}
   geminiRequester: {fileID: 5377829080582609121}
 --- !u!114 &7994099023651425974
@@ -129,7 +129,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   service: 1
-  assistantHeaderPrompt: Assets/Ultimate Game Agent/Assistants/World Building Agent/worldBuildingAgentHeaderPrompt.txt
+  assistantHeaderPrompt: Assets/GAMER/Assistants/World Building Agent/worldBuildingAgentHeaderPrompt.txt
   chatGptRequester: {fileID: 3521436226080661293}
   geminiRequester: {fileID: 5377829080582609121}
   imageReferencePath: Assets/AiReferenceImages/ReferenceImage.jpg

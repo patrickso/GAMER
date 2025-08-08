@@ -43,6 +43,7 @@ public static class LevelInstantiator
     /// <returns>True if the level was successfully instantiated, false otherwise.</returns>
     public static bool InstantiateLevelFromAIResponse(string aiResponseJson, Dictionary<string, GameObject> availablePrefabs, Transform parentTransform, string promptUsed)
     {
+        string rawAiResponse = aiResponseJson;
         if (string.IsNullOrEmpty(aiResponseJson))
         {
             Debug.LogError("Error: AI response JSON string is null or empty.");
@@ -89,7 +90,7 @@ public static class LevelInstantiator
             // Add AiGeneratedObject component and set the prompt
             AiGeneratedObject aiGenObject = levelRootParent.AddComponent<AiGeneratedObject>();
             aiGenObject.SetPromptUsed(promptUsed);
-
+            aiGenObject.SetResponse(rawAiResponse);
 
             // Dictionary to store parent GameObjects for each group type (e.g., "Mountains", "Trees")
             Dictionary<string, Transform> groupParents = new Dictionary<string, Transform>();
